@@ -73,7 +73,7 @@ Smart App Control switched on will refuse to run it.
 | `E` | Spanish / English |
 | `F` | how often the news refreshes |
 | `S` | the district's sources |
-| `B` | the stories kept |
+| `B` | the stories kept; there, `Up` / `Down` choose one and `Space` marks it "do not read" (left out of the lineup) or takes the mark off |
 | `Z` / `L` | check in with the investigator / her case files |
 | `H` | a cap from the district |
 | `Q` | quit |
