@@ -32,6 +32,8 @@ your computer: no account, no API key, no subscription.
 - Switches between English and Spanish with `E`.
 - Shows where the news came from: `S` puts the district's sources on a board beside the anchor.
 - Puts a cap from the district on the anchor with `H`.
+- Stands upright for a phone: `--hot` is a tall view with the anchor above the teleprompter, and
+  `--record` saves it as a 1080 x 1920 video (see [Phone-sized videos](#phone-sized-videos)).
 
 ## Getting started
 
@@ -75,9 +77,29 @@ Smart App Control switched on will refuse to run it.
 | `Z` / `L` | check in with the investigator / her case files |
 | `H` | a cap from the district |
 | `Q` | quit |
+| `Tab` | in the tall view (`--hot`): a menu of every key |
 
 `CountryFried_News --help` lists every key and option. `CountryFried_News doctor` checks the voice,
 the microphone, Ollama and every news source, and is the first thing to run if something looks wrong.
+
+## Phone-sized videos
+
+Open a terminal in the folder you unzipped (type `cmd` in the folder's address bar) and run:
+
+```
+CountryFried_News watch --hot                       the tall view: anchor above, teleprompter below
+CountryFried_News watch --story 3 --record promo    save story 3 as promo.mp4, then stop
+CountryFried_News watch --record evening            record the whole show until you press Q
+```
+
+- `--hot` makes the window tall and narrow (60 columns by 53 rows) and puts it back afterwards.
+  Every key is listed down the left edge, and `Tab` opens a menu of them.
+- `--story 3` starts on story 3 of the stories you last watched - the number shown in the header
+  (`STORY 3/10`) and in the list `B` brings up - without gathering the news again.
+- `--record promo` saves `promo.mp4` in the folder you are in: 1080 x 1920, the size phones,
+  Instagram, TikTok and Shorts use. The sound is whatever your PC plays while it records, so close
+  anything else that makes a sound. Nothing else needs to be installed.
+- For OBS, add a Window Capture of the window named "Country Fried. News".
 
 ## This is a demo
 
